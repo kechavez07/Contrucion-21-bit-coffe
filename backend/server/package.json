@@ -10,7 +10,8 @@
   },
   "scripts": {
     "start": "node index.js",
-    "dev": "node index.js"
+    "dev": "node index.js",
+    "test": "node --test test/restockRequests.test.js"
   },
   "dependencies": {
     "cors": "^2.8.5",
